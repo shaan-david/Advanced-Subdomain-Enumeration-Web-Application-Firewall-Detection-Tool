@@ -1,0 +1,2 @@
+# Advanced-Subdomain-Enumeration-Web-Application-Firewall-Detection-Tool
+WAFRecon is an advanced cybersecurity reconnaissance tool for automated subdomain enumeration, DNS reconnaissance, live host discovery, open port scanning, and Web Application Firewall (WAF) detection. Designed for bug bounty hunters, penetration testers, and security researchers to identify and analyze external attack surfaces efficiently.
